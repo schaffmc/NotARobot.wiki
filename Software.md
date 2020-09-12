@@ -16,3 +16,4 @@ Every message to the Hues will require a bridge IP address, a Phillips Hue-assig
 
 These four things need to be updated in my uploaded Python code. I wasn't planning on sharing the code with anybody, so I had these things hardcoded throughout.
 
+Note: I kept running into some difficulty in commanding the Hue bulbs at all -- it turned out to be that my computer and the Hue Hub were operating on different wi-fi networks. They apparently need to be on the same wifi network to talk to each other. 
