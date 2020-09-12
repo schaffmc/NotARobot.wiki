@@ -33,3 +33,6 @@ This was the part of the project that took the most amount of math/figuring/tuni
 1. Read the ADC voltage
 2. Look at the ADC voltages that we've seen recently (within the last two heartbeats) and determine Recent Max, Recent Min and -- most importantly -- Moving Average. 
 3. Compare the most ADC voltage (lets call it Vnow) with the Recent Max (Vrmax) and Moving Average (Vmave). If that Vnow falls considerably above Vmave -- assume its a heartbeat. I spent time trying to dial in what "considerably" meant, and for me and my setup, very reliably a Vnow > **.5***(Vrmax - Vmave) + Vmave was a heartbeat. 
+
+## Software Output
+![image](https://user-images.githubusercontent.com/33561169/92988483-cec17e80-f480-11ea-96e7-9219704b22ef.png)
