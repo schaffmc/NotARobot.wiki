@@ -11,9 +11,3 @@
 * Standard small electronics prototyping stuffs: breadboard, jumpers, soldering iron
 
 ![image](https://user-images.githubusercontent.com/33561169/92987781-88692100-f47a-11ea-88ce-4cec6eaacd3a.png)
-
-
-
-
-# Software Setup
-* 
