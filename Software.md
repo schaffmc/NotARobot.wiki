@@ -23,7 +23,13 @@ The code is well-commented, so I won't go through it in detail here.
 
 But, I do want to cover one thing specifically in how it works: while the ADC is set to sample the pulse sensor at 1600Hz -- the Python code cannot possibly read off the ADC anywhere near that fast. In fact, rather than having Python sample from the ADC every X seconds -- which it is NOT good at doing -- I wrote a big FOR loop and at the beginning of each iteration, it reads the data off the ADC and records the time it took the data. 
 
-An important ramification of this method is that if the code in the FOR loops gets too complicated, the time it takes to get through an iteration gets longer, and the less of 
+An important ramification of this method is that if the code in the FOR loops gets too complicated, the time it takes to get through an iteration gets longer, and therefore the less samples of the Pulse Sensor you'll be able to get within the span of a single heartbeat. Since we're trying to find where a heartbeat is happening real-time, that means we need to do that in that very same FOR loop that we want to be relatively fast and uncomplicated; it limits how fancy we want the math to get. 
+
+Another timing note -- Phillips Hue are slooooow. I _had_ to use two bulbs in alternation for this to run fast enough. (Thanks to my husband for having that idea when one lightbulb wasn't moving fast enough for me.)
 
 ##Detecting a Heartbeat
-This was the part of the project that took the most amount of tuning. 
+This was the part of the project that took the most amount of math/figuring/tuning. I'll leave the code to the script itself but say that generally, the strategy is this:
+
+1. Read the ADC voltage
+2. Look at the ADC voltages that we've seen recently (within the last two heartbeats) and determine Recent Max, Recent Min and -- most importantly -- Moving Average. 
+3. Compare the most ADC voltage (lets call it Vnow) with the Recent Max (Vrmax) and Moving Average (Vmave). If that Vnow falls considerably above Vmave -- assume its a heartbeat. I spent time trying to dial in what "considerably" meant, and for me and my setup, very reliably a Vnow > **.5***(Vrmax - Vmave) + Vmave was a heartbeat. 
