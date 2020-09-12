@@ -27,7 +27,7 @@ An important ramification of this method is that if the code in the FOR loops ge
 
 Another timing note -- Phillips Hue are slooooow. I _had_ to use two bulbs in alternation for this to run fast enough. (Thanks to my husband for having that idea when one lightbulb wasn't moving fast enough for me.)
 
-##Detecting a Heartbeat
+## Detecting a Heartbeat
 This was the part of the project that took the most amount of math/figuring/tuning. I'll leave the code to the script itself but say that generally, the strategy is this:
 
 1. Read the ADC voltage
