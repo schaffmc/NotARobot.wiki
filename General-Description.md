@@ -4,11 +4,14 @@
 * Pulse sensor (PSA001); I got mine off Pimoroni.com but they are available on Amazon, as well. https://shop.pimoroni.com/products/pulse-sensor-amped
 * Pimoroni I2C breakout garden hat -- any of these would work https://shop.pimoroni.com/?q=I2c+breakout+garden+HAT
 * Pimoroni ADS1015 +/- 24V 12-bit ADC I2C breakout https://shop.pimoroni.com/products/ads1015-adc-breakout. A +/-24VDC range is overkill for the output of the pulse sensor, but it was what was easily available/implementable. 12 bit resolution worked well enough for this purpose.
-* Pimoroni 5x5 LED Matrix
+* Pimoroni 5x5 LED Matrix  https://shop.pimoroni.com/products/5x5-rgb-matrix-breakout
 
 ### Non-RPi Stuff
-* Phillips Hue, hub + 2 color bulbs -- this is not strictly necessary, you could display the heartbeat on the LED matrix alone. But it's awfully cool, and a good way for me to learn about RestAPIs.
+* Phillips Hue, hub + 2 color bulbs -- this is not strictly necessary, you could display the heartbeat on the LED matrix alone. But it's awfully cool, and a good way for me to learn about RestAPIs. https://bit.ly/32n0Yhd
+* IKEA floor lamp  https://www.ikea.com/us/en/p/solleftea-floor-lamp-with-led-bulb-oval-white-90416151/
 * Standard small electronics prototyping stuffs: breadboard, jumpers, soldering iron
+
+
 
 
 # Software Setup
